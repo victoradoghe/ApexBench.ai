@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:04:50.832Z",
+  "updatedAt": "2026-12-02T02:31:16.822Z",
   "speedMeasuredAt": "2026-08-06T15:38:10.552Z",
   "source": "openrouter.ai public API; speed/TTFT measured via streamed completions",
   "models": {
@@ -124,16 +124,16 @@
       "ttft": null
     },
     "deepseek/deepseek-v4-pro": {
-      "priceIn": 0.888,
-      "priceOut": 1.508,
+      "priceIn": 0.754,
+      "priceOut": 1.51,
       "ctx": 1049,
       "uptime": 100,
       "tps": 56,
       "ttft": 1.14
     },
     "deepseek/deepseek-v4-flash": {
-      "priceIn": 0.09,
-      "priceOut": 0.18,
+      "priceIn": 0.12,
+      "priceOut": 0.17,
       "ctx": 1049,
       "uptime": 100,
       "tps": 166.4,
@@ -206,8 +206,8 @@
       "ttft": 1.22
     },
     "openai/gpt-5.6-sol": {
-      "priceIn": 4,
-      "priceOut": 20,
+      "priceIn": 5,
+      "priceOut": 30,
       "ctx": 1050,
       "uptime": 100,
       "tps": null,
@@ -304,7 +304,7 @@
       "priceIn": 0.3,
       "priceOut": 1,
       "ctx": 262,
-      "uptime": 66.67,
+      "uptime": 100,
       "tps": 78.4,
       "ttft": 1.32
     },
@@ -320,7 +320,7 @@
       "priceIn": 0.32,
       "priceOut": 1.28,
       "ctx": 1000,
-      "uptime": 96.67,
+      "uptime": 100,
       "tps": null,
       "ttft": null
     },
@@ -341,7 +341,7 @@
       "priceIn": 0.36,
       "priceOut": 0.4,
       "ctx": 33,
-      "uptime": 100,
+      "uptime": 84.62,
       "tps": null,
       "ttft": null
     },
@@ -450,7 +450,7 @@
       "priceIn": 0.8,
       "priceOut": 3.2,
       "ctx": 300,
-      "uptime": 100,
+      "uptime": null,
       "tps": null,
       "ttft": null
     },
@@ -471,7 +471,7 @@
       "priceIn": 2,
       "priceOut": 8,
       "ctx": 128,
-      "uptime": null,
+      "uptime": 0,
       "tps": null,
       "ttft": null
     }
