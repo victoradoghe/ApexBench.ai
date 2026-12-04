@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:56:18.817Z",
+  "updatedAt": "2026-12-04T20:51:21.215Z",
   "speedMeasuredAt": "2026-08-06T15:38:10.552Z",
   "source": "openrouter.ai public API; speed/TTFT measured via streamed completions",
   "models": {
@@ -124,8 +124,8 @@
       "ttft": null
     },
     "deepseek/deepseek-v4-pro": {
-      "priceIn": 0.89,
-      "priceOut": 1.507,
+      "priceIn": 0.707,
+      "priceOut": 1.543,
       "ctx": 1049,
       "uptime": 100,
       "tps": 56,
@@ -185,7 +185,7 @@
       "priceIn": 1.75,
       "priceOut": 14,
       "ctx": 400,
-      "uptime": 100,
+      "uptime": 92,
       "tps": null,
       "ttft": null
     },
@@ -294,7 +294,7 @@
     },
     "moonshotai/kimi-k3": {
       "priceIn": 0.192,
-      "priceOut": 16,
+      "priceOut": 15.9,
       "ctx": 1049,
       "uptime": 100,
       "tps": 27.2,
@@ -304,7 +304,7 @@
       "priceIn": 0.3,
       "priceOut": 1,
       "ctx": 262,
-      "uptime": 100,
+      "uptime": 93.1,
       "tps": 78.4,
       "ttft": 1.32
     },
@@ -375,7 +375,7 @@
       "priceIn": 5,
       "priceOut": 30,
       "ctx": 1000,
-      "uptime": 100,
+      "uptime": null,
       "tps": null,
       "ttft": null
     },
