@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:30:13.801Z",
+  "updatedAt": "2026-12-06T07:34:28.870Z",
   "speedMeasuredAt": "2026-08-06T15:38:10.552Z",
   "source": "openrouter.ai public API; speed/TTFT measured via streamed completions",
   "models": {
@@ -145,8 +145,8 @@
       "ttft": null
     },
     "deepseek/deepseek-chat": {
-      "priceIn": 0.257,
-      "priceOut": 1.029,
+      "priceIn": 0.32,
+      "priceOut": 0.89,
       "ctx": 164,
       "uptime": 100,
       "tps": null,
@@ -328,7 +328,7 @@
       "priceIn": 0.66,
       "priceOut": 1,
       "ctx": 33,
-      "uptime": null,
+      "uptime": 100,
       "tps": null,
       "ttft": null
     },
@@ -471,7 +471,7 @@
       "priceIn": 2,
       "priceOut": 8,
       "ctx": 128,
-      "uptime": null,
+      "uptime": 100,
       "tps": null,
       "ttft": null
     }
