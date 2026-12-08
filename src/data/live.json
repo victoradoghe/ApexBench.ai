@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:13:20.496Z",
+  "updatedAt": "2026-12-08T02:00:11.890Z",
   "speedMeasuredAt": "2026-08-06T15:38:10.552Z",
   "source": "openrouter.ai public API; speed/TTFT measured via streamed completions",
   "models": {
@@ -471,7 +471,7 @@
       "priceIn": 2,
       "priceOut": 8,
       "ctx": 128,
-      "uptime": 100,
+      "uptime": null,
       "tps": null,
       "ttft": null
     }
