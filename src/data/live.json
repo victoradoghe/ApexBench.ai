@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:27:34.093Z",
+  "updatedAt": "2026-12-09T11:23:38.210Z",
   "speedMeasuredAt": "2026-08-06T15:38:10.552Z",
   "source": "openrouter.ai public API; speed/TTFT measured via streamed completions",
   "models": {
@@ -124,8 +124,8 @@
       "ttft": null
     },
     "deepseek/deepseek-v4-pro": {
-      "priceIn": 0.737,
-      "priceOut": 1.509,
+      "priceIn": 0.89,
+      "priceOut": 1.507,
       "ctx": 1049,
       "uptime": 100,
       "tps": 56,
