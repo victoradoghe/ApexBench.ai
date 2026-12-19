@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:59:32.335Z",
+  "updatedAt": "2026-12-19T05:13:48.339Z",
   "speedMeasuredAt": "2026-08-06T15:38:10.552Z",
   "source": "openrouter.ai public API; speed/TTFT measured via streamed completions",
   "models": {
@@ -261,8 +261,8 @@
       "ttft": null
     },
     "z-ai/glm-5": {
-      "priceIn": 1,
-      "priceOut": 3.2,
+      "priceIn": 0.6,
+      "priceOut": 1.92,
       "ctx": 205,
       "uptime": 100,
       "tps": 336.5,
