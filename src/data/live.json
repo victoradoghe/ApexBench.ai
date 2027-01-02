@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:52:32.455Z",
+  "updatedAt": "2027-01-02T06:17:12.582Z",
   "speedMeasuredAt": "2026-08-06T15:38:10.552Z",
   "source": "openrouter.ai public API; speed/TTFT measured via streamed completions",
   "models": {
@@ -429,8 +429,8 @@
       "ttft": null
     },
     "meta-llama/llama-3.1-8b-instruct": {
-      "priceIn": 0.02,
-      "priceOut": 0.04,
+      "priceIn": 0.05,
+      "priceOut": 0.08,
       "ctx": 131,
       "uptime": 100,
       "tps": null,
