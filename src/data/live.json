@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:17:12.582Z",
+  "updatedAt": "2027-01-02T18:23:39.118Z",
   "speedMeasuredAt": "2026-08-06T15:38:10.552Z",
   "source": "openrouter.ai public API; speed/TTFT measured via streamed completions",
   "models": {
@@ -269,8 +269,8 @@
       "ttft": 13.35
     },
     "z-ai/glm-5.2": {
-      "priceIn": 0.065,
-      "priceOut": 5.2,
+      "priceIn": 0.084,
+      "priceOut": 4.68,
       "ctx": 1049,
       "uptime": 100,
       "tps": null,
@@ -429,8 +429,8 @@
       "ttft": null
     },
     "meta-llama/llama-3.1-8b-instruct": {
-      "priceIn": 0.05,
-      "priceOut": 0.08,
+      "priceIn": 0.02,
+      "priceOut": 0.04,
       "ctx": 131,
       "uptime": 100,
       "tps": null,
@@ -471,7 +471,7 @@
       "priceIn": 2,
       "priceOut": 8,
       "ctx": 128,
-      "uptime": null,
+      "uptime": 100,
       "tps": null,
       "ttft": null
     }
